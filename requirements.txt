@@ -1,0 +1,8 @@
+# ReviewForge-CLI - 依赖文件
+# ReviewForge-CLI - Requirements
+# 零依赖设计，仅使用Python标准库
+# Zero-dependency design, only uses Python standard library
+
+# 可选依赖（用于GLM API调用）
+# Optional dependency (for GLM API calls)
+requests>=2.28.0
